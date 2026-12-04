@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Application Tracker</title>
+  <meta name="description" content="Progress of job applications: company, role, dates, status, and tailored documents.">
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --ink: #15202b;
+      --muted: #5b6b7c;
+      --line: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.04);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", ui-sans-serif, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #d1fae5 0%, transparent 55%),
+        radial-gradient(900px 400px at 100% 0%, #e0f2fe 0%, transparent 50%),
+        var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+    h1 { font-size: clamp(1.6rem, 2.5vw, 2.1rem); letter-spacing: -0.03em; margin: 0 0 6px; }
+    .subtitle { color: var(--muted); margin: 0; max-width: 40rem; }
+    .updated {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      box-shadow: var(--shadow);
+      white-space: nowrap;
+    }
+    .updated strong { color: var(--ink); font-weight: 600; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 24px; }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .stat .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+    .stat .count { font-size: 1.8rem; font-weight: 700; letter-spacing: -0.03em; margin-top: 4px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .error {
+      margin: 0 0 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+    }
+    .empty {
+      text-align: center;
+      padding: 64px 24px;
+    }
+    .empty-icon {
+      width: 64px; height: 64px; margin: 0 auto 16px;
+      border-radius: 20px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid; place-items: center;
+      font-size: 1.6rem;
+    }
+    .empty h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    .empty p { margin: 0 auto; max-width: 32rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 14px 16px; vertical-align: top; }
+    th {
+      font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); font-weight: 700;
+      border-bottom: 1px solid var(--line);
+      background: #f8fafc;
+    }
+    td { border-bottom: 1px solid var(--line); }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #f8fafc; }
+    .company { font-weight: 650; }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      border-radius: 999px; padding: 4px 10px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+      text-transform: capitalize; white-space: nowrap;
+    }
+    .badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .links a, .job-link {
+      color: var(--accent); font-weight: 600; text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .links a:hover, .job-link:hover { text-decoration: underline; }
+    .notes { max-width: 18rem; color: var(--muted); font-size: 0.9rem; }
+    .cards { display: none; }
+    .card {
+      border-top: 1px solid var(--line);
+      padding: 18px 18px 16px;
+    }
+    .card:first-child { border-top: 0; }
+    .card-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    .card h3 { margin: 0; font-size: 1.05rem; }
+    .meta { margin: 10px 0 0; display: grid; gap: 6px; }
+    .meta div { font-size: 0.92rem; color: var(--muted); }
+    .meta span { color: var(--ink); font-weight: 600; }
+    footer { margin-top: 20px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+    @media (max-width: 800px) {
+      .table-wrap { display: none; }
+      .cards { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Job Application Tracker</h1>
+        <p class="subtitle">Company, role, dates, and status for every application, plus links to tailored documents when they are available.</p>
+      </div>
+      <div class="updated" id="updated">Last updated: <strong>—</strong></div>
+    </header>
+    <div id="error" hidden class="error"></div>
+    <section class="stats" id="stats" aria-label="Application counts by status"></section>
+    <section class="panel" id="board" aria-live="polite"></section>
+    <footer>Data is loaded from <code>applications.json</code> in this folder.</footer>
+  </div>
+  <script>
+    const STATUS_STYLES = {
+      applied: ["#1d4ed8", "#dbeafe"],
+      submitted: ["#1d4ed8", "#dbeafe"],
+      screening: ["#0e7490", "#cffafe"],
+      assessment: ["#0e7490", "#cffafe"],
+      interview: ["#6d28d9", "#ede9fe"],
+      "phone screen": ["#6d28d9", "#ede9fe"],
+      "phone interview": ["#6d28d9", "#ede9fe"],
+      onsite: ["#6d28d9", "#ede9fe"],
+      "final interview": ["#6d28d9", "#ede9fe"],
+      offer: ["#047857", "#d1fae5"],
+      accepted: ["#065f46", "#a7f3d0"],
+      rejected: ["#b91c1c", "#fee2e2"],
+      declined: ["#57534e", "#e7e5e4"],
+      withdrawn: ["#57534e", "#e7e5e4"],
+      ghosted: ["#78716c", "#f5f5f4"],
+      preparing: ["#b45309", "#fef3c7"],
+      "in progress": ["#b45309", "#fef3c7"],
+      saved: ["#475569", "#e2e8f0"]
+    };
+    const DEFAULT_STYLE = ["#334155", "#e2e8f0"];
+    const SUMMARY_ORDER = ["applied", "interview", "offer", "rejected"];
+
+    function normalizeStatus(status) {
+      return String(status || "unknown").trim().toLowerCase();
+    }
+    function badgeStyle(status) {
+      return STATUS_STYLES[normalizeStatus(status)] || DEFAULT_STYLE;
+    }
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+    function formatDate(value) {
+      if (!value) return "—";
+      const raw = String(value);
+      const d = new Date(raw);
+      if (Number.isNaN(d.getTime())) return escapeHtml(raw);
+      const hasTime = /T\d{2}:/.test(raw);
+      const opts = hasTime
+        ? { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }
+        : { year: "numeric", month: "short", day: "numeric" };
+      return escapeHtml(d.toLocaleString("en-US", opts));
+    }
+    function badge(status) {
+      const [color, bg] = badgeStyle(status);
+      const label = escapeHtml(status || "Unknown");
+      return `<span class="badge" style="color:${color};background:${bg}">${label}</span>`;
+    }
+    function docLinks(app) {
+      const items = [];
+      if (app.job_url) items.push(`<a class="job-link" href="${escapeHtml(app.job_url)}" target="_blank" rel="noopener noreferrer">Job posting</a>`);
+      if (app.resume_url) items.push(`<a href="${escapeHtml(app.resume_url)}" target="_blank" rel="noopener noreferrer">Resume / CV</a>`);
+      if (app.cover_letter_url) items.push(`<a href="${escapeHtml(app.cover_letter_url)}" target="_blank" rel="noopener noreferrer">Cover letter</a>`);
+      return items.length ? `<div class="links">${items.join("")}</div>` : `<span class="muted">—</span>`;
+    }
+    function renderStats(apps) {
+      const counts = {};
+      for (const app of apps) {
+        const key = normalizeStatus(app.status);
+        counts[key] = (counts[key] || 0) + 1;
+      }
+      const keys = [
+        ...SUMMARY_ORDER.filter((k) => true),
+        ...Object.keys(counts).filter((k) => !SUMMARY_ORDER.includes(k) && k !== "unknown").sort()
+      ];
+      const cards = [`<article class="stat"><div class="label">Total</div><div class="count">${apps.length}</div></article>`];
+      for (const key of keys) {
+        const n = counts[key] || 0;
+        cards.push(`<article class="stat"><div class="label">${escapeHtml(key)}</div><div class="count">${n}</div></article>`);
+      }
+      document.getElementById("stats").innerHTML = cards.join("");
+    }
+    function emptyState() {
+      return `
+        <div class="empty">
+          <div class="empty-icon" aria-hidden="true">📋</div>
+          <h2>No applications yet</h2>
+          <p>When applications are logged in <code>applications.json</code>, they will show up here with company, role, dates, status, and links to tailored documents.</p>
+        </div>`;
+    }
+    function renderTable(apps) {
+      const rows = apps.map((app) => `
+        <tr>
+          <td>
+            <div class="company">${escapeHtml(app.company || "—")}</div>
+            ${app.location ? `<div class="muted">${escapeHtml(app.location)}</div>` : ""}
+          </td>
+          <td>
+            <div>${escapeHtml(app.job_title || "—")}</div>
+          </td>
+          <td>${formatDate(app.application_date)}</td>
+          <td>
+            ${badge(app.status)}
+            ${app.status_date ? `<div class="muted">${formatDate(app.status_date)}</div>` : ""}
+          </td>
+          <td>${docLinks(app)}</td>
+          <td class="notes">${escapeHtml(app.notes || "") || '<span class="muted">—</span>'}</td>
+        </tr>`).join("");
+      return `
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Company</th>
+                <th>Job title</th>
+                <th>Applied</th>
+                <th>Status</th>
+                <th>Documents &amp; links</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>`;
+    }
+    function renderCards(apps) {
+      const cards = apps.map((app) => `
+        <article class="card">
+          <div class="card-top">
+            <div>
+              <h3>${escapeHtml(app.company || "—")}</h3>
+              <div>${escapeHtml(app.job_title || "—")}</div>
+            </div>
+            ${badge(app.status)}
+          </div>
+          <div class="meta">
+            ${app.location ? `<div>Location: <span>${escapeHtml(app.location)}</span></div>` : ""}
+            <div>Applied: <span>${formatDate(app.application_date)}</span></div>
+            ${app.status_date ? `<div>Status date: <span>${formatDate(app.status_date)}</span></div>` : ""}
+          </div>
+          <div style="margin-top:12px">${docLinks(app)}</div>
+          ${app.notes ? `<p class="notes" style="margin:10px 0 0">${escapeHtml(app.notes)}</p>` : ""}
+        </article>`).join("");
+      return `<div class="cards">${cards}</div>`;
+    }
+    function renderBoard(apps) {
+      const board = document.getElementById("board");
+      if (!apps.length) {
+        board.innerHTML = emptyState();
+        return;
+      }
+      board.innerHTML = renderTable(apps) + renderCards(apps);
+    }
+    async function load() {
+      const errorEl = document.getElementById("error");
+      try {
+        const res = await fetch("applications.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("Could not load applications.json (" + res.status + ")");
+        const data = await res.json();
+        const apps = Array.isArray(data.applications) ? data.applications : [];
+        const updated = document.getElementById("updated");
+        updated.innerHTML = "Last updated: <strong>" + (data.last_updated ? formatDate(data.last_updated) : "—") + "</strong>";
+        renderStats(apps);
+        renderBoard(apps);
+      } catch (err) {
+        errorEl.hidden = false;
+        errorEl.textContent = "The dashboard could not load application data. " + (err && err.message ? err.message : "");
+        renderStats([]);
+        renderBoard([]);
+      }
+    }
+    load();
+  </script>
+</body>
+</html>
