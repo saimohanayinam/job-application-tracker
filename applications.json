@@ -1,4 +1,39 @@
 {
-  "last_updated": "2026-12-04T11:18:15-06:00",
-  "applications": []
+  "last_updated": "2026-12-04T12:52:08-06:00",
+  "applications": [
+    {
+      "id": "duke-application-analyst-cardiology",
+      "company": "Duke University Health System",
+      "job_title": "Application Analyst - Cardiology Level 1 or 2",
+      "location": "Remote (NC)",
+      "application_date": "2026-12-04",
+      "status": "applied",
+      "status_date": "2026-12-04",
+      "job_url": "https://careers.duke.edu/job/Remote-Application-Analyst-Cardiology-Level-1-or-2-NC-27710/1454462500/",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "duke-application-analyst-cardiology-v1",
+      "resume_file": "resume_duke-application-analyst-cardiology-v1.pdf",
+      "cv_version": "duke-application-analyst-cardiology-v1",
+      "cv_file": "cv_duke-application-analyst-cardiology-v1.pdf",
+      "notes": ""
+    },
+    {
+      "id": "stanford-clinical-applications-analyst-epic-resolute-billing",
+      "company": "Stanford Health Care",
+      "job_title": "Clinical Applications Analyst 1 - Epic Resolute Billing",
+      "location": "Palo Alto, CA (hybrid)",
+      "application_date": "2026-12-04",
+      "status": "applied",
+      "status_date": "2026-12-04",
+      "job_url": "https://stanfordmedicine.wd115.myworkdayjobs.com/en-US/SHC_External_Career_Site/job/Clinical-Applications-Analyst-1---Epic-Resolute-Billing_R2661150",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "stanford-clinical-applications-analyst-1-resolute-billing-v1",
+      "resume_file": "resume_stanford-clinical-applications-analyst-1-resolute-billing-v1.pdf",
+      "cv_version": "stanford-clinical-applications-analyst-1-resolute-billing-v1",
+      "cv_file": "cv_stanford-clinical-applications-analyst-1-resolute-billing-v1.pdf",
+      "notes": ""
+    }
+  ]
 }
