@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:52:08-06:00",
+  "last_updated": "2026-12-04T12:55:17-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -34,6 +34,23 @@
       "cv_version": "stanford-clinical-applications-analyst-1-resolute-billing-v1",
       "cv_file": "cv_stanford-clinical-applications-analyst-1-resolute-billing-v1.pdf",
       "notes": ""
+    },
+    {
+      "id": "cooper-application-analyst-i-iam",
+      "company": "Cooper University Health Care",
+      "job_title": "Application Analyst I IAM",
+      "location": "Camden, NJ",
+      "application_date": "",
+      "status": "applied",
+      "status_date": "2026-12-04",
+      "job_url": "",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "cooper-norcross-application-analyst-i-iam-v1",
+      "resume_file": "resume_cooper-norcross-application-analyst-i-iam-v1.pdf",
+      "cv_version": "cooper-norcross-application-analyst-i-iam-v1",
+      "cv_file": "cv_cooper-norcross-application-analyst-i-iam-v1.pdf",
+      "notes": "Application started but not confirmed submitted; finish submission on Cooper iCIMS"
     }
   ]
 }
