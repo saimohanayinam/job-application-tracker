@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T06:51:00-06:00",
+  "last_updated": "2026-12-08T07:50:30-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -93,7 +93,7 @@
       "location": "Salt Lake City, UT (onsite; hybrid possible after training)",
       "application_date": "2026-12-08",
       "status": "applied",
-      "status_date": "2026-12-08T06:51:00-06:00",
+      "status_date": "2026-12-08T06:51:36-06:00",
       "job_url": "https://utah.peopleadmin.com/postings/212006",
       "resume_url": "",
       "cv_url": "",
@@ -102,6 +102,57 @@
       "cv_version": "utah-clinical-application-analyst-pediatrics-v1",
       "cv_file": "cv_utah-clinical-application-analyst-pediatrics-v1.pdf",
       "notes": "Wait for response (PeopleAdmin confirmation CN004129215)"
+    },
+    {
+      "id": "unitedhealth-group-tech-support-specialist-minneapolis",
+      "company": "UnitedHealth Group",
+      "job_title": "Tech Support Specialist (req 2397354)",
+      "location": "Minneapolis, MN",
+      "application_date": "2026-12-08",
+      "status": "applied",
+      "status_date": "2026-12-08T07:06:00-06:00",
+      "job_url": "https://uhg.taleo.net/careersection/10000/jobapply.ftl?job=2397354",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "unitedhealth-group-tech-support-specialist-minneapolis_v1",
+      "resume_file": "resume_unitedhealth-group-tech-support-specialist-minneapolis_v1.pdf",
+      "cv_version": "unitedhealth-group-tech-support-specialist-minneapolis_v1",
+      "cv_file": "cv_unitedhealth-group-tech-support-specialist-minneapolis_v1.pdf",
+      "notes": "Wait for recruiter review"
+    },
+    {
+      "id": "qualtrics-technical-support-analyst-chicago",
+      "company": "Qualtrics",
+      "job_title": "Technical Support Analyst (8316957)",
+      "location": "Chicago, IL (hybrid)",
+      "application_date": "2026-12-08",
+      "status": "applied",
+      "status_date": "2026-12-08T07:30:00-06:00",
+      "job_url": "https://www.qualtrics.com/careers/us/en/job/8316957?gh_jid=8316957",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "qualtrics-technical-support-analyst-chicago_v1",
+      "resume_file": "resume_qualtrics-technical-support-analyst-chicago_v1.pdf",
+      "cv_version": "qualtrics-technical-support-analyst-chicago_v1",
+      "cv_file": "cv_qualtrics-technical-support-analyst-chicago_v1.pdf",
+      "notes": "Wait for recruiter review"
+    },
+    {
+      "id": "christus-clinical-informatics-systems-analyst-i",
+      "company": "CHRISTUS Health",
+      "job_title": "Clinical Informatics Systems Analyst I - Health Informatics (410351)",
+      "location": "Irving, TX (CHRISTUS System Office; on site, up to 20% travel)",
+      "application_date": "",
+      "status": "applied",
+      "status_date": "2026-12-08T06:52:14-06:00",
+      "job_url": "https://careers.christushealth.org/opportunity/clinical-informatics-systems-analyst-i-health-informatics-410351",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "christus-clinical-informatics-systems-analyst-i-v1",
+      "resume_file": "resume_christus-clinical-informatics-systems-analyst-i-v1.pdf",
+      "cv_version": "christus-clinical-informatics-systems-analyst-i-v1",
+      "cv_file": "cv_christus-clinical-informatics-systems-analyst-i-v1.pdf",
+      "notes": "Application incomplete; log in to CHRISTUS Health Infor career site, go to My Applications and complete/submit it"
     }
   ]
 }
