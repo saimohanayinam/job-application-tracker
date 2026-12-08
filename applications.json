@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T10:58:32-06:00",
+  "last_updated": "2026-12-08T06:51:00-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -85,6 +85,23 @@
       "cv_version": "metro-state-it-spec-1-service-center-specialist-v1",
       "cv_file": "cv_metro-state-it-spec-1-service-center-specialist-v1.pdf",
       "notes": "Wait for response (Workday status: Under Review)"
+    },
+    {
+      "id": "utah-clinical-application-analyst-pediatrics",
+      "company": "University of Utah Health (Dept. of Pediatrics)",
+      "job_title": "Clinical Application Analysts I/II (PRN46768B)",
+      "location": "Salt Lake City, UT (onsite; hybrid possible after training)",
+      "application_date": "2026-12-08",
+      "status": "applied",
+      "status_date": "2026-12-08T06:51:00-06:00",
+      "job_url": "https://utah.peopleadmin.com/postings/212006",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "utah-clinical-application-analyst-pediatrics-v1",
+      "resume_file": "resume_utah-clinical-application-analyst-pediatrics-v1.pdf",
+      "cv_version": "utah-clinical-application-analyst-pediatrics-v1",
+      "cv_file": "cv_utah-clinical-application-analyst-pediatrics-v1.pdf",
+      "notes": "Wait for response (PeopleAdmin confirmation CN004129215)"
     }
   ]
 }
