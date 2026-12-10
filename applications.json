@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T07:50:30-06:00",
+  "last_updated": "2026-12-10T07:55:02-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -144,7 +144,7 @@
       "location": "Irving, TX (CHRISTUS System Office; on site, up to 20% travel)",
       "application_date": "",
       "status": "applied",
-      "status_date": "2026-12-08T06:52:14-06:00",
+      "status_date": "2026-12-10",
       "job_url": "https://careers.christushealth.org/opportunity/clinical-informatics-systems-analyst-i-health-informatics-410351",
       "resume_url": "",
       "cv_url": "",
@@ -152,7 +152,7 @@
       "resume_file": "resume_christus-clinical-informatics-systems-analyst-i-v1.pdf",
       "cv_version": "christus-clinical-informatics-systems-analyst-i-v1",
       "cv_file": "cv_christus-clinical-informatics-systems-analyst-i-v1.pdf",
-      "notes": "Application incomplete; log in to CHRISTUS Health Infor career site, go to My Applications and complete/submit it"
+      "notes": "Complete the incomplete application tasks on the CHRISTUS career site (My Applications)"
     }
   ]
 }
