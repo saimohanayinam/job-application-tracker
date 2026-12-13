@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T18:00:00-06:00",
+  "last_updated": "2026-12-12T18:00:00-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -58,8 +58,8 @@
       "job_title": "Data Analyst, Faculty Information Systems",
       "location": "Denton, TX (on site)",
       "application_date": "2026-12-07",
-      "status": "applied",
-      "status_date": "2026-12-07",
+      "status": "rejected",
+      "status_date": "2026-12-13",
       "job_url": "https://careers.pageuppeople.com/1151/cw/en-us/job/515582/data-analyst",
       "resume_url": "",
       "cv_url": "",
@@ -67,7 +67,7 @@
       "resume_file": "resume_unt-data-analyst-faculty-information-systems-v1.pdf",
       "cv_version": "unt-data-analyst-faculty-information-systems-v1",
       "cv_file": "cv_unt-data-analyst-faculty-information-systems-v1.pdf",
-      "notes": "Send 2 professional references to UNT HR (form left them blank)"
+      "notes": ""
     },
     {
       "id": "metro-state-it-spec-1-service-center-specialist",
