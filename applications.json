@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:00:00-06:00",
+  "last_updated": "2026-12-14T08:48:28-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -153,6 +153,40 @@
       "cv_version": "christus-clinical-informatics-systems-analyst-i-v1",
       "cv_file": "cv_christus-clinical-informatics-systems-analyst-i-v1.pdf",
       "notes": "Complete the incomplete application tasks on the CHRISTUS career site (My Applications)"
+    },
+    {
+      "id": "reddit-front-end-software-engineer-consumer-engineering-remote",
+      "company": "Reddit",
+      "job_title": "Front End Software Engineer, Consumer Engineering",
+      "location": "Remote, US",
+      "application_date": "2026-12-14",
+      "status": "applied",
+      "status_date": "2026-12-14",
+      "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8147559",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "reddit-front-end-software-engineer-consumer-engineering-remote-v1",
+      "resume_file": "reddit-front-end-software-engineer-consumer-engineering-remote-v1-resume.pdf",
+      "cv_version": "reddit-front-end-software-engineer-consumer-engineering-remote-v1",
+      "cv_file": "reddit-front-end-software-engineer-consumer-engineering-remote-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "verkada-technical-support-engineer-san-mateo",
+      "company": "Verkada",
+      "job_title": "Technical Support Engineer",
+      "location": "San Mateo, CA (on-site)",
+      "application_date": "2026-12-14",
+      "status": "applied",
+      "status_date": "2026-12-14",
+      "job_url": "https://job-boards.greenhouse.io/verkada/jobs/5063200007",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "verkada-technical-support-engineer-san-mateo-v1",
+      "resume_file": "verkada-technical-support-engineer-san-mateo-v1-resume.pdf",
+      "cv_version": "verkada-technical-support-engineer-san-mateo-v1",
+      "cv_file": "verkada-technical-support-engineer-san-mateo-v1-cv.pdf",
+      "notes": ""
     }
   ]
 }
