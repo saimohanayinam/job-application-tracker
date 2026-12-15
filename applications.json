@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T08:48:28-06:00",
+  "last_updated": "2026-12-15T08:55:04-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -186,6 +186,40 @@
       "resume_file": "verkada-technical-support-engineer-san-mateo-v1-resume.pdf",
       "cv_version": "verkada-technical-support-engineer-san-mateo-v1",
       "cv_file": "verkada-technical-support-engineer-san-mateo-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "oscar-health-operations-engineer-i-nyc",
+      "company": "Oscar Health",
+      "job_title": "Operations Engineer I",
+      "location": "New York, NY (hybrid, 3 days/week)",
+      "application_date": "2026-12-15",
+      "status": "applied",
+      "status_date": "2026-12-15",
+      "job_url": "https://oscarhealth.com/careers/jobs?gh_jid=8301410",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "oscar-health-operations-engineer-i-nyc-v1",
+      "resume_file": "oscar-health-operations-engineer-i-nyc-v1-resume.pdf",
+      "cv_version": "oscar-health-operations-engineer-i-nyc-v1",
+      "cv_file": "oscar-health-operations-engineer-i-nyc-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "pathai-software-engineer-i-fullstack-boston",
+      "company": "PathAI",
+      "job_title": "Software Engineer I, Fullstack",
+      "location": "Boston, MA (hybrid; no relocation assistance)",
+      "application_date": "2026-12-15",
+      "status": "applied",
+      "status_date": "2026-12-15",
+      "job_url": "https://www.pathai.com/careers/8696764002?gh_jid=8696764002",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "pathai-software-engineer-i-fullstack-boston-v1",
+      "resume_file": "pathai-software-engineer-i-fullstack-boston-v1-resume.pdf",
+      "cv_version": "pathai-software-engineer-i-fullstack-boston-v1",
+      "cv_file": "pathai-software-engineer-i-fullstack-boston-v1-cv.pdf",
       "notes": ""
     }
   ]
