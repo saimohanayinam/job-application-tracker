@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T02:52:00-06:00",
+  "last_updated": "2026-12-16T08:50:00-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -220,6 +220,23 @@
       "resume_file": "pathai-software-engineer-i-fullstack-boston-v1-resume.pdf",
       "cv_version": "pathai-software-engineer-i-fullstack-boston-v1",
       "cv_file": "pathai-software-engineer-i-fullstack-boston-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "klaviyo-it-specialist-boston",
+      "company": "Klaviyo",
+      "job_title": "IT Specialist (I)",
+      "location": "Boston, MA (on-site)",
+      "application_date": "2026-12-16",
+      "status": "applied",
+      "status_date": "2026-12-16",
+      "job_url": "https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "klaviyo-it-specialist-boston-v1",
+      "resume_file": "klaviyo-it-specialist-boston-v1-resume.pdf",
+      "cv_version": "klaviyo-it-specialist-boston-v1",
+      "cv_file": "klaviyo-it-specialist-boston-v1-cv.pdf",
       "notes": ""
     }
   ]
