@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:52:00-06:00",
+  "last_updated": "2026-12-17T07:53:48-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -237,6 +237,23 @@
       "resume_file": "klaviyo-it-specialist-boston-v1-resume.pdf",
       "cv_version": "klaviyo-it-specialist-boston-v1",
       "cv_file": "klaviyo-it-specialist-boston-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "jamf-technical-customer-support-associate-minneapolis",
+      "company": "Jamf",
+      "job_title": "Technical Customer Support Associate",
+      "location": "Minneapolis, MN (hybrid)",
+      "application_date": "2026-12-17",
+      "status": "applied",
+      "status_date": "2026-12-17",
+      "job_url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6288881004",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "jamf-technical-customer-support-associate-minneapolis-v1",
+      "resume_file": "jamf-technical-customer-support-associate-minneapolis-v1-resume.pdf",
+      "cv_version": "jamf-technical-customer-support-associate-minneapolis-v1",
+      "cv_file": "jamf-technical-customer-support-associate-minneapolis-v1-cv.pdf",
       "notes": ""
     }
   ]
