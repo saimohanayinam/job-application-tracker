@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T07:53:48-06:00",
+  "last_updated": "2026-12-18T10:50:00-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -126,8 +126,8 @@
       "job_title": "Technical Support Analyst (8316957)",
       "location": "Chicago, IL (hybrid)",
       "application_date": "2026-12-08",
-      "status": "applied",
-      "status_date": "2026-12-08T07:30:00-06:00",
+      "status": "rejected",
+      "status_date": "2026-12-18",
       "job_url": "https://www.qualtrics.com/careers/us/en/job/8316957?gh_jid=8316957",
       "resume_url": "",
       "cv_url": "",
@@ -135,7 +135,7 @@
       "resume_file": "resume_qualtrics-technical-support-analyst-chicago_v1.pdf",
       "cv_version": "qualtrics-technical-support-analyst-chicago_v1",
       "cv_file": "cv_qualtrics-technical-support-analyst-chicago_v1.pdf",
-      "notes": "Wait for recruiter review"
+      "notes": ""
     },
     {
       "id": "christus-clinical-informatics-systems-analyst-i",
