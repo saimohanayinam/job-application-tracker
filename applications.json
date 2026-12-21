@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:50:00-06:00",
+  "last_updated": "2026-12-21T08:47:10-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -255,6 +255,40 @@
       "cv_version": "jamf-technical-customer-support-associate-minneapolis-v1",
       "cv_file": "jamf-technical-customer-support-associate-minneapolis-v1-cv.pdf",
       "notes": ""
+    },
+    {
+      "id": "jane-pauley-chc-desktop-support-technician-indianapolis",
+      "company": "Jane Pauley Community Health Center, Inc.",
+      "job_title": "Desktop Support Technician",
+      "location": "Indianapolis, IN",
+      "application_date": "2026-12-21",
+      "status": "applied",
+      "status_date": "2026-12-21",
+      "job_url": "https://job-boards.greenhouse.io/thejanepauleycommunityhealthcenterinc/jobs/4450155009",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "jane-pauley-chc-desktop-support-technician-indianapolis-v1",
+      "resume_file": "jane-pauley-chc-desktop-support-technician-indianapolis-v1-resume.pdf",
+      "cv_version": "jane-pauley-chc-desktop-support-technician-indianapolis-v1",
+      "cv_file": "jane-pauley-chc-desktop-support-technician-indianapolis-v1-cv.pdf",
+      "notes": "Await recruiter review"
+    },
+    {
+      "id": "hsag-analyst-i-remote",
+      "company": "Health Services Advisory Group, Inc.",
+      "job_title": "Analyst I - REMOTE",
+      "location": "Remote (US)",
+      "application_date": "2026-12-21",
+      "status": "applied",
+      "status_date": "2026-12-21",
+      "job_url": "https://jobs.lever.co/hsag/2937f26a-3e66-4d42-ba61-c26e5b52f488",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "hsag-analyst-i-remote-v1",
+      "resume_file": "hsag-analyst-i-remote-v1-resume.pdf",
+      "cv_version": "hsag-analyst-i-remote-v1",
+      "cv_file": "hsag-analyst-i-remote-v1-cv.pdf",
+      "notes": "Await recruiter review"
     }
   ]
 }
