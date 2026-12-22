@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T19:55:45-06:00",
+  "last_updated": "2026-12-22T08:47:12-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -306,6 +306,40 @@
       "cv_version": "",
       "cv_file": "",
       "notes": "Application was never submitted and was removed; re-apply on the University of Houston careers site if still interested."
+    },
+    {
+      "id": "webchart-application-support-specialist-emr-remote",
+      "company": "WebChart (Medical Informatics Engineering / Enterprise Health)",
+      "job_title": "Application Support Specialist - EMR",
+      "location": "Remote (US)",
+      "application_date": "2026-12-22",
+      "status": "applied",
+      "status_date": "2026-12-22",
+      "job_url": "https://job-boards.greenhouse.io/webchartnow/jobs/4300811009",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "webchart-application-support-specialist-emr-remote-v1",
+      "resume_file": "webchart-application-support-specialist-emr-remote-v1-resume.pdf",
+      "cv_version": "webchart-application-support-specialist-emr-remote-v1",
+      "cv_file": "webchart-application-support-specialist-emr-remote-v1-cv.pdf",
+      "notes": "Await review; Enterprise Health will contact if the application is a good fit."
+    },
+    {
+      "id": "remedy-data-analyst-summit-nj",
+      "company": "Remedy",
+      "job_title": "Data Analyst",
+      "location": "Summit, NJ (On-site)",
+      "application_date": "2026-12-22",
+      "status": "applied",
+      "status_date": "2026-12-22",
+      "job_url": "https://job-boards.greenhouse.io/remedy/jobs/8963196002",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "remedy-data-analyst-summit-nj-v1",
+      "resume_file": "remedy-data-analyst-summit-nj-v1-resume.pdf",
+      "cv_version": "remedy-data-analyst-summit-nj-v1",
+      "cv_file": "remedy-data-analyst-summit-nj-v1-cv.pdf",
+      "notes": "Monitor email for confirmation and follow-up (note: posting lists Summit, NJ on-site)"
     }
   ]
 }
