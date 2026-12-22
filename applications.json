@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T18:47:03-06:00",
+  "last_updated": "2026-12-21T19:55:45-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -289,6 +289,23 @@
       "cv_version": "hsag-analyst-i-remote-v1",
       "cv_file": "hsag-analyst-i-remote-v1-cv.pdf",
       "notes": "Await recruiter review"
+    },
+    {
+      "id": "university-of-houston-clinical-information-system-analyst-i",
+      "company": "University of Houston-System",
+      "job_title": "Clinical Information System Analyst I (UH Health)",
+      "location": "",
+      "application_date": "",
+      "status": "withdrawn",
+      "status_date": "2026-12-21",
+      "job_url": "",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "",
+      "resume_file": "",
+      "cv_version": "",
+      "cv_file": "",
+      "notes": "Application was never submitted and was removed; re-apply on the University of Houston careers site if still interested."
     }
   ]
 }
