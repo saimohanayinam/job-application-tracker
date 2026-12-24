@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T08:47:12-06:00",
+  "last_updated": "2026-12-24T08:04:11-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -340,6 +340,23 @@
       "cv_version": "remedy-data-analyst-summit-nj-v1",
       "cv_file": "remedy-data-analyst-summit-nj-v1-cv.pdf",
       "notes": "Monitor email for confirmation and follow-up (note: posting lists Summit, NJ on-site)"
+    },
+    {
+      "id": "canvas-medical-technical-support-specialist-remote",
+      "company": "Canvas Medical",
+      "job_title": "Technical Support Specialist",
+      "location": "Fully Remote (US)",
+      "application_date": "2026-12-24",
+      "status": "applied",
+      "status_date": "2026-12-24",
+      "job_url": "https://jobs.ashbyhq.com/canvas-medical/4e43e06d-0c63-41da-8a17-9d4a14df78ce",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "canvas-medical-technical-support-specialist-remote-v1",
+      "resume_file": "canvas-medical-technical-support-specialist-remote-v1-resume.pdf",
+      "cv_version": "canvas-medical-technical-support-specialist-remote-v1",
+      "cv_file": "canvas-medical-technical-support-specialist-remote-v1-cv.pdf",
+      "notes": "Watch email for confirmation or recruiter follow-up."
     }
   ]
 }
