@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T08:04:11-06:00",
+  "last_updated": "2026-12-28T08:55:16-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -357,6 +357,23 @@
       "cv_version": "canvas-medical-technical-support-specialist-remote-v1",
       "cv_file": "canvas-medical-technical-support-specialist-remote-v1-cv.pdf",
       "notes": "Watch email for confirmation or recruiter follow-up."
+    },
+    {
+      "id": "perforce-associate-it-support-engineer-minneapolis",
+      "company": "Perforce Software",
+      "job_title": "Associate IT Support Engineer",
+      "location": "Minneapolis, MN (hybrid)",
+      "application_date": "2026-12-28",
+      "status": "applied",
+      "status_date": "2026-12-28",
+      "job_url": "https://jobs.lever.co/perforce/bd3dc706-9e6f-4d7d-985d-814db4e01cd0",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "perforce-associate-it-support-engineer-minneapolis-v1",
+      "resume_file": "perforce-associate-it-support-engineer-minneapolis-v1-resume.pdf",
+      "cv_version": "perforce-associate-it-support-engineer-minneapolis-v1",
+      "cv_file": "perforce-associate-it-support-engineer-minneapolis-v1-cv.pdf",
+      "notes": ""
     }
   ]
 }
