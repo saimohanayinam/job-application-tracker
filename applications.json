@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T08:55:16-06:00",
+  "last_updated": "2026-12-29T08:15:18-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -373,6 +373,23 @@
       "resume_file": "perforce-associate-it-support-engineer-minneapolis-v1-resume.pdf",
       "cv_version": "perforce-associate-it-support-engineer-minneapolis-v1",
       "cv_file": "perforce-associate-it-support-engineer-minneapolis-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "aledade-software-engineer-ii-front-end-remote",
+      "company": "Aledade",
+      "job_title": "Software Engineer II- Front End",
+      "location": "Remote, US",
+      "application_date": "2026-12-29",
+      "status": "applied",
+      "status_date": "2026-12-29",
+      "job_url": "https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "aledade-software-engineer-ii-front-end-remote-v1",
+      "resume_file": "aledade-software-engineer-ii-front-end-remote-v1-resume.pdf",
+      "cv_version": "aledade-software-engineer-ii-front-end-remote-v1",
+      "cv_file": "aledade-software-engineer-ii-front-end-remote-v1-cv.pdf",
       "notes": ""
     }
   ]
