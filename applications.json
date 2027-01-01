@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T08:50:34-06:00",
+  "last_updated": "2027-01-01T08:09:21-06:00",
   "applications": [
     {
       "id": "duke-application-analyst-cardiology",
@@ -407,6 +407,23 @@
       "resume_file": "horizon3-ai-software-engineer-partner-integrations-remote-v1-resume.pdf",
       "cv_version": "horizon3-ai-software-engineer-partner-integrations-remote-v1",
       "cv_file": "horizon3-ai-software-engineer-partner-integrations-remote-v1-cv.pdf",
+      "notes": ""
+    },
+    {
+      "id": "amplitude-software-engineer-ii-session-replay-san-francisco",
+      "company": "Amplitude",
+      "job_title": "Software Engineer II, Session Replay - Product Engineering",
+      "location": "San Francisco, CA",
+      "application_date": "2027-01-01",
+      "status": "applied",
+      "status_date": "2027-01-01",
+      "job_url": "https://jobs.ashbyhq.com/amplitude/10e009bb-1c27-4e01-8221-a706fc065e58",
+      "resume_url": "",
+      "cv_url": "",
+      "resume_version": "amplitude-software-engineer-ii-session-replay-san-francisco-v1",
+      "resume_file": "amplitude-software-engineer-ii-session-replay-san-francisco-v1-resume.pdf",
+      "cv_version": "amplitude-software-engineer-ii-session-replay-san-francisco-v1",
+      "cv_file": "amplitude-software-engineer-ii-session-replay-san-francisco-v1-cv.pdf",
       "notes": ""
     }
   ]
